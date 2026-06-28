@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dragon Ball - Landing Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<h1 class="text-center text-danger text-decoration-underline my-4">Simulador de Pelea de Personajes de Dragon Ball</h1>
+
+<section class="container mb-5">
+    <div class="card p-4">
+        <h2>¿Qué es Dragon Ball?</h2>
+        <p>
+            Dragon Ball es un anime y manga creado por Akira Toriyama.
+            La historia sigue las aventuras de Goku y otros guerreros
+            que protegen la Tierra de poderosos enemigos.
+        </p>
+        <p>
+            En esta página podrás conocer algunos personajes y comparar
+            su nivel de poder mediante un simulador básico.
+        </p>
+    </div>
+</section>
+
+
+<!-- LISTADO DE PERSONAJES -->
+<section class="container">
+    <div class="row" id="personajes">
+        <!-- JS inserta las cards -->
+    </div>
+</section>
+
+<hr class="container my-4">
+
+<p class="text-center text-muted">
+    Selecciona dos personajes y compara su poder base (KI) para
+    determinar quién ganaría una batalla.
+</p>
+
+<!-- SIMULADOR -->
+<section class="container mb-5">
+    <h3 class="text-center mb-3">Simulador de Batalla</h3>
+
+    <select id="p1" class="form-select mb-2"></select>
+    <select id="p2" class="form-select mb-2"></select>
+
+    <button class="btn btn-danger w-100" onclick="simular()">Pelear</button>
+
+    <div id="resultado" class="text-center mt-3"></div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
